@@ -1,0 +1,6 @@
+dvc
+dvc[gdrive]
+pandas
+numpy
+pyspark
+kaggle

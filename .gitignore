@@ -15,6 +15,7 @@ data/processed/*
 spark-warehouse/
 metastore_db/
 derby.log
+data\phase3_benchmark\_spark_export_4m\
 
 # Hadoop
 *.log
@@ -28,3 +29,6 @@ results/
 # IDE
 .vscode/
 .idea/
+/data/phase3_benchmark/_spark_export_4m
+data/phase3_benchmark/_spark_export_4m/.part-00000-43def7c0-9aee-45ff-bfad-b039ec97cd9a-c000.csv.crc
+data/phase3_benchmark/_spark_export_4m/.part-00000-68fddd5a-170d-457a-9eaa-ad56140a751d-c000.csv.crc
